@@ -1,2 +1,16 @@
 # Agile-Team_project-2
 Mini project for Agile practical
+# Agile Team Mini Project 
+## Project Description
+This project is developed as part of an agile practical assignment to understand team colloboration and version control.
+## Team Members
+-Student A
+-Student B
+-Student C
+## Tools Used
+-GitHub
+-Agile Board
+-Markdown
+##Branching Strategy
+-main: stable code 
+-feature branches:indiviual features
